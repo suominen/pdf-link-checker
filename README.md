@@ -4,6 +4,24 @@ Extract the links from PDF files and check that each one works. Meant
 as a pre-release check for documents you produce: run it on the PDF
 before publishing, by hand or from a Makefile.
 
+## Installation
+
+With [pipx](https://pipx.pypa.io/), straight from the repository:
+
+```
+pipx install git+https://github.com/suominen/pdf-link-checker.git
+```
+
+This puts `pdf-link-checker` on your `PATH` in an environment of its
+own, together with the packages it needs. Append `@REF` to the URL
+to install a particular commit, branch or tag.
+
+To update an existing installation to the current `main`:
+
+```
+pipx install --force git+https://github.com/suominen/pdf-link-checker.git
+```
+
 ## Usage
 
 ```
