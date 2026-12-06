@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-link-checker"
+version = "0.1.0"
+description = "Extract the links from PDF files and check that each one works"
+readme = "README.md"
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = ["pypdf>=3.1", "dnspython>=2.0"]
+
+[project.scripts]
+pdf-link-checker = "pdf_link_checker:main"
+
+[tool.setuptools]
+py-modules = ["pdf_link_checker"]
